@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/api/client.ts","./src/components/Chandelier.tsx","./src/components/Confetti.tsx","./src/components/Countdown.tsx","./src/pages/Dashboard.tsx","./src/pages/Gifts.tsx","./src/pages/Ideas.tsx","./src/pages/Prep.tsx","./src/pages/Traditions.tsx","./vite.config.ts"],"version":"5.6.3"}
